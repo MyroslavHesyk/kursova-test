@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Спитай Персика</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-head">
+        <p class="logo">Кіт Персик</p>
+        <nav class="site-menu">
+            <a href="index.html">Головна</a>
+            <a href="gallery.html">Галерея</a>
+            <a href="ball.html">Спитай Персика</a>
+            <button onclick="switchTheme()">День / ніч</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Спитай Персика</h1>
+        <p>Постав запитання, на яке можна відповісти «так» або «ні».</p>
+
+        <div class="ask">
+            <img src="./img/cat6.jpg" class="ask__img" alt="Персик">
+            <div>
+                <p id="answer">Мур?</p>
+                <button onclick="ask()">Спитати</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-foot">
+        <p>Зробила Оля, 6-А. Персик допомагав</p>
+    </footer>
+
+    <script src="random.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

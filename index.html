@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Кіт Персик</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-head">
+        <p class="logo">Кіт Персик</p>
+        <nav class="site-menu">
+            <a href="index.html">Головна</a>
+            <a href="gallery.html">Галерея</a>
+            <a href="ball.html">Спитай Персика</a>
+            <button onclick="switchTheme()">День / ніч</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Мій кіт Персик</h1>
+        <p>Рудий, нахабний і найкращий у світі</p>
+        <a href="gallery.html" class="button">Подивитися фото</a>
+    </section>
+
+    <main class="container">
+        <h2>Три факти про Персика</h2>
+
+        <div class="cards">
+            <article class="card">
+                <h3>Спить</h3>
+                <p>Шістнадцять годин на добу. Решту часу лежить.</p>
+            </article>
+            <article class="card">
+                <h3>Їсть</h3>
+                <p>О шостій ранку. Якщо не насипати, будить лапою.</p>
+            </article>
+            <article class="card">
+                <h3>Полює</h3>
+                <p>На шкарпетки. Рахунок: 12:0 на його користь.</p>
+            </article>
+        </div>
+
+        <h2 class="love">Що він любить</h2>
+        <ul class="love-list">
+            <li>рибу</li>
+            <li>картонні коробки</li>
+            <li>лежати на клавіатурі</li>
+        </ul>
+        <p>Усе про котів є <a href="https://uk.wikipedia.org/wiki/Кіт_свійський" target="_blank">у Вікіпедії</a>.</p>
+
+        <div class="like-box">
+            <button onclick="like()">Погладити Персика</button>
+            <p>Погладили: <b id="likes">0</b></p>
+        </div>
+    </main>
+
+    <footer class="site-foot">
+        <p>Зробила Оля, 6-А. Персик допомагав</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
